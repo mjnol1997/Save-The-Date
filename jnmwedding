@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Josue & Melissa Wedding</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#fafafa;
+color:#333;
+scroll-behavior:smooth;
+}
+
+section{
+padding:70px 20px;
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1523438885200-e635ba2c371e");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:60px;
+margin:0;
+}
+
+.hero h2{
+font-weight:300;
+}
+
+.countdown{
+font-size:26px;
+margin-top:20px;
+}
+
+.invite-box{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:8px;
+}
+
+button{
+padding:15px 30px;
+border:none;
+background:black;
+color:white;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#444;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:12px;
+max-width:400px;
+margin:auto;
+}
+
+input,textarea{
+padding:12px;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO / DIGITAL INVITATION -->
+
+<div class="hero">
+
+<h1>Josue & Melissa</h1>
+<h2>We're Getting Married</h2>
+
+<h2>December 5th, 2026</h2>
+
+<div class="countdown" id="countdown"></div>
+
+</div>
+
+<!-- OUR STORY -->
+
+<section>
+
+<h2>Our Story</h2>
+
+<div class="invite-box">
+
+<p>
+
+We met, fell in love, and began a journey that brought us here.
+
+Through laughter, adventures, and countless memories, we realized
+we wanted to spend the rest of our lives together.
+
+Now we’re excited to celebrate this new chapter with the people we love most.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ENGAGEMENT PHOTO GALLERY -->
+
+<section>
+
+<h2>Engagement Photos</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+<img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df">
+<img src="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57">
+<img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b">
+
+</div>
+
+</section>
+
+<!-- WEDDING DETAILS -->
+
+<section>
+
+<h2>Wedding Details</h2>
+
+<div class="invite-box">
+
+<p>
+
+📍 Rancho Los Recuerdos<br>
+Phoenix, Arizona<br><br>
+
+December 5th, 2026
+
+</p>
+
+</div>
+
+</section>
+
+<!-- RSVP -->
+
+<section>
+
+<h2>RSVP</h2>
+
+<div class="invite-box">
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="number" placeholder="Number Attending">
+
+<textarea placeholder="Message for the couple"></textarea>
+
+<button type="submit">Submit RSVP</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- SONG REQUEST -->
+
+<section>
+
+<h2>Song Request 🎶</h2>
+
+<div class="invite-box">
+
+<form>
+
+<input type="text" placeholder="Song Name">
+
+<input type="text" placeholder="Artist">
+
+<input type="text" placeholder="Your Name">
+
+<button type="submit">Request Song</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+Josue & Melissa • Wedding Celebration 2026
+
+</footer>
+
+<script>
+
+var countDownDate = new Date("Dec 5, 2026 16:00:00").getTime();
+
+var x = setInterval(function() {
+
+var now = new Date().getTime();
+
+var distance = countDownDate - now;
+
+var days = Math.floor(distance/(1000*60*60*24));
+
+var hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+var minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+
+document.getElementById("countdown").innerHTML =
+days + " days " + hours + " hrs " + minutes + " min";
+
+},1000);
+
+</script>
+
+</body>
+</html>
